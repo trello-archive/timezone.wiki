@@ -19,6 +19,7 @@
 5. While on the VPN navigate to https://timezone.trello.com/ to verify your existence.
 
 
+
 ### I'm a globetrotter and I need to update this on a hourly basis. #now
 
 1. Intergallatically navigate to [people.json](https://github.com/trello/timezone/blob/master/people.json) and edit the file.
@@ -32,7 +33,8 @@
 5. While on the VPN navigate to https://timezone.trello.com/ to confirm your update.
 
 
-### Goodbye cruel world. Peace out.
+
+### I want to disappear... goodbye cruel world.
 1. Intergallatically navigate to [people.json](https://github.com/trello/timezone/blob/master/people.json) and edit the file.
 2. Find your person dataset and remove it while keeping the json file formatting in place.
 ```json
